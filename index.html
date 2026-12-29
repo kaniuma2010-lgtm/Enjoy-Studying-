@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enjoy Studying</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <header class="header">
+    <h1>📚 Enjoy Studying</h1>
+    <p>Learn • Focus • Achieve</p>
+  </header>
+
+  <!-- HOME PAGE -->
+  <section id="homePage">
+
+    <div class="welcome">
+      <h2 id="welcomeText">Welcome, Student!</h2>
+      <input type="text" id="studentName" placeholder="Enter your name">
+      <button id="saveNameButton">Save Name</button>
+    </div>
+
+    <h2>What would you like to do?</h2>
+
+    <div class="menu">
+
+      <button data-page="marksPage">📝 Marks Calculator</button>
+
+      <button data-page="performancePage">📊 Performance Analyzer</button>
+
+      <button data-page="timerPage">⏱️ Focus Timer</button>
+
+      <button data-page="rewardsPage">🏆 Reward Gallery</button>
+
+      <button data-page="historyPage">📖 Study History</button>
+
+    </div>
+
+  </section>
+
+  <!-- MARKS CALCULATOR -->
+  <section id="marksPage" class="hidden">
+
+    <button data-home>← Home</button>
+
+    <h2>📝 Marks Calculator</h2>
+
+    <input type="text" id="examName" placeholder="Examination name">
+
+    <div class="subject-list">
+
+      <label>Tamil</label>
+      <input type="number" id="tamil" min="0" max="100" placeholder="Tamil marks">
+
+      <label>English</label>
+      <input type="number" id="english" min="0" max="100" placeholder="English marks">
+
+      <label>Maths</label>
+      <input type="number" id="maths" min="0" max="100" placeholder="Maths marks">
+
+      <label>Physics</label>
+      <input type="number" id="physics" min="0" max="100" placeholder="Physics marks">
+
+      <label>Chemistry</label>
+      <input type="number" id="chemistry" min="0" max="100" placeholder="Chemistry marks">
+
+      <label>Computer Science</label>
+      <input type="number" id="cs" min="0" max="100" placeholder="Computer Science marks">
+
+    </div>
+
+    <button id="calculateButton">Calculate Marks</button>
+
+    <div id="marksResult"></div>
+
+    <button id="saveRecordButton" disabled>Save Examination</button>
+
+    <h3>Previous Examinations</h3>
+    <div id="recordsList"></div>
+
+  </section>
+
+  <!-- PERFORMANCE ANALYZER -->
+  <section id="performancePage" class="hidden">
+
+    <button data-home>← Home</button>
+
+    <h2>📊 Performance Analyzer</h2>
+
+    <div class="card">
+      <h3>🏆 Best Examination</h3>
+      <div id="bestExam">No examination records yet.</div>
+    </div>
+
+    <div class="card">
+      <h3>📈 Examination Comparison</h3>
+      <div id="comparisonResults"></div>
+    </div>
+
+    <div class="card">
+      <h3>📚 Subject Average</h3>
+      <div id="subjectResults"></div>
+    </div>
+
+  </section>
+
+  <!-- FOCUS TIMER -->
+  <section id="timerPage" class="hidden">
+
+    <button data-home>← Home</button>
+
+    <h2>⏱️ Focus Timer</h2>
+
+    <p>Choose your study duration</p>
+
+    <div class="duration-options">
+
+      <button class="duration-button active" data-minutes="15">15 min</button>
+
+      <button class="duration-button" data-minutes="30">30 min</button>
+
+      <button class="duration-button" data-minutes="45">45 min</button>
+
+      <button class="duration-button" data-minutes="60">60 min</button>
+
+    </div>
+
+    <div class="timer-box">
+      <h1 id="timerDisplay">15:00</h1>
+      <p id="timerStatus">Ready to focus?</p>
+    </div>
+
+    <p id="pauseInfo">Pauses used: 0</p>
+
+    <div class="timer-controls">
+
+      <button id="startTimerButton">Start</button>
+
+      <button id="pauseTimerButton" disabled>Pause</button>
+
+      <button id="resetTimerButton">Reset</button>
+
+    </div>
+
+    <div id="timerResult"></div>
+
+  </section>
+
+  <!-- REWARD GALLERY -->
+  <section id="rewardsPage" class="hidden">
+
+    <button data-home>← Home</button>
+
+    <h2>🏆 Reward Gallery</h2>
+
+    <div class="card">
+      <h3>⭐ Total Points</h3>
+      <h2 id="totalPoints">0</h2>
+    </div>
+
+    <div class="card">
+      <h3>📖 Completed Sessions</h3>
+      <h2 id="totalSessions">0</h2>
+    </div>
+
+    <h3>🏅 Achievements</h3>
+
+    <p>Unlock badges through your hard work!</p>
+
+    <div id="achievementList" class="achievement-list"></div>
+
+  </section>
+
+  <!-- STUDY HISTORY -->
+  <section id="historyPage" class="hidden">
+
+    <button data-home>← Home</button>
+
+    <h2>📖 Study History</h2>
+
+    <div id="historyList"></div>
+
+  </section>
+
+  <footer>
+    <p>Made with 💙 for learners</p>
+    <p>Enjoy Studying • Learn • Focus • Achieve</p>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
