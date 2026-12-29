@@ -1,0 +1,343 @@
+
+/* =================================
+   ENJOY STUDYING - MAIN CSS
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dff4ff, #eef8ff);
+  color: #183b56;
+  padding: 15px;
+}
+
+.app {
+  max-width: 650px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 22px;
+  box-shadow: 0 5px 20px rgba(30, 100, 150, 0.12);
+}
+
+.header {
+  text-align: center;
+  background: linear-gradient(135deg, #168bd2, #65c5f5);
+  color: white;
+  padding: 28px 15px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+.header h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  font-size: 15px;
+  letter-spacing: 1px;
+}
+
+h2 {
+  margin: 20px 0 15px;
+  color: #176da5;
+}
+
+h3 {
+  margin-bottom: 12px;
+  color: #176da5;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* =================================
+   WELCOME SECTION
+================================= */
+
+.welcome {
+  background: #e9f7ff;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.welcome h2 {
+  margin-top: 0;
+}
+
+/* =================================
+   INPUTS
+================================= */
+
+input {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 14px;
+  border: 2px solid #c6e6f8;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #fbfdff;
+  color: #183b56;
+}
+
+input:focus {
+  outline: none;
+  border-color: #269bdc;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+button {
+  background: #168bd2;
+  color: white;
+  border: none;
+  padding: 12px 17px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 5px 3px;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:disabled {
+  background: #aabac5;
+  cursor: not-allowed;
+}
+
+/* =================================
+   HOME MENU
+================================= */
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  margin: 20px 0;
+}
+
+.menu button {
+  min-height: 115px;
+  padding: 15px 8px;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #e1f4ff, #c5eaff);
+  color: #12669e;
+  border: 2px solid #b8e3fa;
+  font-size: 15px;
+  box-shadow: 0 3px 8px rgba(30, 100, 150, 0.08);
+}
+
+/* =================================
+   PAGE SECTIONS
+================================= */
+
+section {
+  margin-bottom: 20px;
+}
+
+section > button[data-home] {
+  background: #e2f3ff;
+  color: #12669e;
+  border: 1px solid #b8e3fa;
+}
+
+/* =================================
+   CARDS
+================================= */
+
+.card {
+  background: #eff9ff;
+  padding: 18px;
+  margin: 14px 0;
+  border-radius: 15px;
+  border: 1px solid #cceafa;
+}
+
+/* =================================
+   MARKS CALCULATOR
+================================= */
+
+.subject-list {
+  display: grid;
+  gap: 5px;
+}
+
+.subject-list label {
+  font-weight: bold;
+  color: #27658c;
+}
+
+#marksResult {
+  background: #e8f7ff;
+  padding: 16px;
+  margin: 15px 0;
+  border-radius: 12px;
+  line-height: 2;
+}
+
+.record-item,
+.subject-item {
+  background: #f0f8ff;
+  border-left: 4px solid #269bdc;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 10px;
+}
+
+/* =================================
+   FOCUS TIMER
+================================= */
+
+.duration-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.duration-button {
+  background: #e1f3ff;
+  color: #176da5;
+  border: 2px solid #c4e8fa;
+}
+
+.duration-button.active {
+  background: #168bd2;
+  color: white;
+}
+
+.timer-box {
+  background: linear-gradient(135deg, #d9f1ff, #b7e5ff);
+  padding: 30px 15px;
+  text-align: center;
+  border-radius: 18px;
+  margin: 20px 0;
+}
+
+.timer-box h1 {
+  font-size: 48px;
+  color: #12669e;
+  margin-bottom: 10px;
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+
+#timerResult {
+  text-align: center;
+  background: #e8f8ee;
+  border-radius: 12px;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+/* =================================
+   REWARD GALLERY
+================================= */
+
+.achievement-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.achievement {
+  background: #e5f5ff;
+  border: 2px solid #9ed9f7;
+  padding: 17px 8px;
+  border-radius: 14px;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.achievement span {
+  display: block;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.achievement small {
+  display: block;
+  color: #52758b;
+}
+
+.achievement.locked {
+  background: #f0f2f4;
+  border-color: #d9dfe3;
+  opacity: 0.7;
+}
+
+/* =================================
+   STUDY HISTORY
+================================= */
+
+.history-item {
+  background: #edf8ff;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 12px;
+  border-left: 4px solid #168bd2;
+}
+
+.history-item small {
+  color: #718b9d;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+  text-align: center;
+  color: #6d91a8;
+  font-size: 13px;
+  padding: 20px 5px 5px;
+  border-top: 1px solid #d9edf8;
+  margin-top: 25px;
+}
+
+/* =================================
+   MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 400px) {
+  .app {
+    padding: 14px;
+  }
+
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .menu button {
+    font-size: 13px;
+    min-height: 105px;
+  }
+
+  .timer-box h1 {
+    font-size: 40px;
+  }
+}
