@@ -646,3 +646,16 @@ displayRewards();
 displayHistory();
 updateTimerDisplay();
 updatePauseInfo();
+// Register Service Worker
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("./sw.js")
+      .then(() => {
+        console.log("Enjoy Studying is ready for offline use!");
+      })
+      .catch((error) => {
+        console.error("Service Worker error:", error);
+      });
+  });
+}
